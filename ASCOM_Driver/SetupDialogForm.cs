@@ -15,7 +15,7 @@ using System.Drawing;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 using ASCOM.GG;
 
-namespace ASCOM.DarkSkyGeek
+namespace ASCOM.GG
 {
     // Form not registered for COM!
     [ComVisible(false)]

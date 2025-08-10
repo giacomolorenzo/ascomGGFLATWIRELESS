@@ -4,7 +4,7 @@
  * Licensed under the MIT License. See the accompanying LICENSE file for terms.
  */
 
-using ASCOM.DarkSkyGeek;
+using ASCOM.GG;
 using ASCOM.DeviceInterface;
 using ASCOM.Utilities;
 using System;
@@ -28,11 +28,11 @@ namespace ASCOM.GG
     //
     // The Guid attribute sets the CLSID for ASCOM.DarkSkyGeek.WirelessFlatPanel
     // The ClassInterface/None attribute prevents an empty interface called
-    // _DarkSkyGeek from being created and used as the [default] interface
+    // GG from being created and used as the [default] interface
     //
 
     /// <summary>
-    /// DarkSkyGeek’s ASCOM WirelessFlatPanel Driver.
+    /// GG’s ASCOM WirelessFlatPanel Driver.
     /// </summary>
     [Guid("b97088ae-7680-4b44-95cb-f08e4b8972e9")]
     [ClassInterface(ClassInterfaceType.None)]

@@ -1,4 +1,4 @@
-namespace ASCOM.DarkSkyGeek
+namespace ASCOM.GG
 {
     partial class SetupDialogForm
     {
@@ -90,7 +90,7 @@ namespace ASCOM.DarkSkyGeek
             // 
             // descriptionLabel
             // 
-            this.descriptionLabel.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.descriptionLabel.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
             | System.Windows.Forms.AnchorStyles.Right)));
             this.descriptionLabel.Location = new System.Drawing.Point(107, 12);
             this.descriptionLabel.Name = "descriptionLabel";
@@ -133,7 +133,7 @@ namespace ASCOM.DarkSkyGeek
             // 
             // deviceSelectionBtn
             // 
-            this.deviceSelectionBtn.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.deviceSelectionBtn.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
             | System.Windows.Forms.AnchorStyles.Right)));
             this.deviceSelectionBtn.Enabled = false;
             this.deviceSelectionBtn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
@@ -147,7 +147,7 @@ namespace ASCOM.DarkSkyGeek
             // 
             // devicesListBox
             // 
-            this.devicesListBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
+            this.devicesListBox.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left)
             | System.Windows.Forms.AnchorStyles.Right)));
             this.devicesListBox.FormattingEnabled = true;
             this.devicesListBox.Location = new System.Drawing.Point(15, 175);

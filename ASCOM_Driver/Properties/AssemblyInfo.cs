@@ -7,12 +7,12 @@
 using System.Reflection;
 using System.Runtime.InteropServices;
 
-[assembly: AssemblyTitle("ASCOM.DarkSkyGeek.WirelessFlatPanel")]
-[assembly: AssemblyDescription("DarkSkyGeek’s Wireless Flat Panel")]
+[assembly: AssemblyTitle("ASCOM.GG.WirelessFlatPanel")]
+[assembly: AssemblyDescription("GG’s Wireless Flat Panel")]
 [assembly: AssemblyConfiguration("")]
 [assembly: AssemblyCompany("")]
-[assembly: AssemblyProduct("DarkSkyGeek’s Wireless Flat Panel")]
-[assembly: AssemblyCopyright("Copyright © 2023 - Present, Julien Lecomte - All Rights Reserved")]
+[assembly: AssemblyProduct("GG’s Wireless Flat Panel")]
+[assembly: AssemblyCopyright("Copyright © 2023 - Present, Giacomo Lorenzo adn Giovanni Sebellin - All Rights Reserved")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 
